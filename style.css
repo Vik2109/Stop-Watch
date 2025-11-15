@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  background: #056c78;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 108, 120, 1) 7%,
+    rgba(9, 9, 121, 1) 54%,
+    rgba(12, 123, 145, 1) 100%
+  );
+  justify-content: center;
+  align-items: center;
+}
+
+.stopWatch-container {
+  height: 500px;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  border: 3px solid black;
+  border-radius: 30px;
+}
+
+h1 {
+  font-size: 4rem;
+  background: linear-gradient(
+    90deg,
+    rgba(42, 123, 155, 1) 0%,
+    rgba(87, 199, 133, 1) 50%,
+    rgba(44, 119, 148, 1) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+}
+
+.display-time {
+  font-size: 3.5rem;
+  font-weight: bold;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  border: none;
+  border-radius: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);
+  box-shadow: 0 3px 6px 0 rgb(1, 4, 9);
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px rgb(1, 4, 9);
+  opacity: 0.9;
+}
+
+.controls :nth-child(2) {
+  font-size: 1.8rem;
+}
+
+@media (max-width: 1080px) {
+  .stopWatch-container {
+    height: 400px;
+    width: 400px;
+  }
+  h1 {
+    font-size: 3.5rem;
+  }
+  .display-time {
+    font-size: 2.8rem;
+  }
+
+  .btn {
+    font-size: 1.5rem;
+  }
+  .controls :nth-child(2) {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .stopWatch-container {
+    height: 300px;
+    width: 380px;
+    gap: 30px;
+  }
+  h1 {
+    font-size: 3rem;
+  }
+  .display-time {
+    font-size: 2.5rem;
+  }
+
+  .btn {
+    font-size: 1.3rem;
+  }
+  .controls :nth-child(2) {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .stopWatch-container {
+    height: 300px;
+    width: 300px;
+    gap: 30px;
+  }
+  h1 {
+    font-size: 3rem;
+  }
+  .display-time {
+    font-size: 2.5rem;
+  }
+
+  .controls {
+    gap: 10px;
+  }
+  .btn {
+    font-size: 1.1rem;
+    padding: 10px 15px;
+  }
+  .controls :nth-child(2) {
+    font-size: 1.1rem;
+  }
+}
